@@ -1,7 +1,3 @@
-<h1 align="center">ขาว　ข่าว　ข้าว</h1>
-<p align="center"><samp>white　·　news　·　rice</samp></p>
-<p align="center"><i>Change one tone mark and the news becomes rice.</i></p>
-
 ### Teetouch Jaknamon
 
 *I teach machines to read Thai, one tone mark at a time.*
