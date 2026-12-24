@@ -2,7 +2,7 @@
 
 *I teach machines to read Thai, one tone mark at a time.*
 
-Building [Remtir](https://github.com/Remtir)
+Building [Remtir](https://github.com/Remtir) · Ex.Typhoon Team
 
 **Model**　[AksonOCR-Lite ↗](https://huggingface.co/Remtir/AksonOCR-Lite)
 
