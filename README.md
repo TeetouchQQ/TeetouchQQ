@@ -6,7 +6,7 @@
 
 *I teach machines to read Thai, one tone mark at a time.*
 
-Building [Remtir](https://github.com/Remtir) · Computer Engineering @ KMITL
+Building [Remtir](https://github.com/Remtir) · KMITL alum · Computer Engineering
 
 **Model**　[AksonOCR-Lite ↗](https://huggingface.co/Remtir/AksonOCR-Lite)
 
