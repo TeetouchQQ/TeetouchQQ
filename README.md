@@ -4,9 +4,9 @@
 
 ### Teetouch Jaknamon
 
-I’m an AI engineer teaching machines to read Thai. I build OCR systems, vision-language models, and benchmarks that catch what they miss.
+*I teach machines to read Thai, one tone mark at a time.*
 
-I’m building [Remtir](https://github.com/Remtir), a Thai computer vision research lab, and studying Computer Engineering at King Mongkut’s Institute of Technology Ladkrabang (KMITL).
+Building [Remtir](https://github.com/Remtir) · Computer Engineering @ KMITL
 
 **Model**　[AksonOCR-Lite ↗](https://huggingface.co/Remtir/AksonOCR-Lite)
 
